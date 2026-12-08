@@ -31,7 +31,7 @@
         "@vueuse/core": "^15.1.0",
         "class-variance-authority": "^0.7.1",
         "clsx": "^2.1.1",
-        "concurrently": "^10.0.7",
+        "concurrently": "^10.1.0",
         "laravel-vite-plugin": "^3.2.1",
         "tailwind-merge": "^3.7.1",
         "tailwindcss": "^4.3.5",
