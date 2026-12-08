@@ -37,7 +37,7 @@
         "tailwindcss": "^4.3.5",
         "typescript": "^6.0.3",
         "vite": "^8.4.1",
-        "vue": "^3.5.46"
+        "vue": "^3.5.47"
     },
     "resolutions": {
         "minimatch":"^11.0.4"
